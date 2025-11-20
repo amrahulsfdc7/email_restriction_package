@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Dummy Domain</label>
+    <values>
+        <field>Domain__c</field>
+        <value>dummy.com</value>
+    </values>
+</CustomMetadata>

@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Email Restriction Config</label>
+    <pluralLabel>Email Restriction Configs</pluralLabel>
+    <visibility>Public</visibility>
+    <fields>
+        <fullName>Enable_Restriction__c</fullName>
+        <label>Enable Restriction</label>
+        <type>Checkbox</type>
+        <defaultValue>true</defaultValue>
+    </fields>
+</CustomObject>
